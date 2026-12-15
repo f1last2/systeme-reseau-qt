@@ -17,6 +17,12 @@ Réalisés en L3 Informatique, parcours Produits et Services Multimédia, à l'U
 
 Les dossiers sont numérotés dans l'ordre de progression. Chacun est un projet CMake indépendant, avec son propre README.
 
+### Prise en main de Qt
+
+| Dossier | Sujet | Classes Qt |
+|---|---|---|
+| [00-convertisseur](00-convertisseur) | Convertir des degrés Celsius en Fahrenheit | `QMainWindow`, signaux et slots |
+
 ### Threads et synchronisation
 
 | Dossier | Sujet | Classes Qt |
