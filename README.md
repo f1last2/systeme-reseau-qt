@@ -1,6 +1,6 @@
 # Système et réseau avec Qt 6
 
-Exercices de programmation **concurrente** (threads, mutex, sémaphores) et **réseau** (UDP, TCP) en C++ avec Qt 6.
+Exercices de programmation **concurrente** (threads, mutex, sémaphores) et **réseau** (UDP, TCP) en C++ avec Qt 6, précédés d'une courte prise en main de Qt.
 
 Réalisés en L3 Informatique, parcours Produits et Services Multimédia, à l'Université Marie et Louis Pasteur (Montbéliard), en 2026.
 
